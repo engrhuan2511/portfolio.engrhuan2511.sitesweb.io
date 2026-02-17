@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link in Bio Portfolio</title>
+    <style>
+        /* --- CONFIGURAÇÕES GERAIS (NÃO MEXA AQUI) --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            transition: all 0.5s ease;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px; /* Tamanho de celular */
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 4px solid var(--primary);
+        }
+
+        h1 { font-size: 1.5rem; margin-bottom: 5px; color: var(--text-main); }
+        p { color: var(--text-sub); margin-bottom: 30px; font-size: 0.9rem; }
+
+        .links { display: flex; flex-direction: column; gap: 15px; }
+
+        .btn {
+            display: block;
+            padding: 16px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px; /* Botão Redondo */
+            transition: transform 0.2s, box-shadow 0.2s;
+            
+            /* As cores vêm das variáveis abaixo */
+            background-color: var(--btn-bg);
+            color: var(--btn-text);
+            border: 2px solid var(--btn-border);
+        }
+
+        .btn:hover { transform: scale(1.02); }
+
+        /* --- TEMA 1: ADVOGADO (Sóbrio e Confiável) --- */
+       body.theme-lawyer {
+            background-color: #f0f2f5;
+            --primary: #1e3a8a; /* Azul Marinho */
+            --text-main: #1e293b;
+            --text-sub: #64748b;
+            --btn-bg: #ffffff;
+            --btn-text: #1e3a8a;
+            --btn-border: #1e3a8a;
+        }
+        body.theme-beauty .btn:hover {
+            background-color: #1e3a8a;
+            color: #ffffff;
+        }
+
+        /* --- TEMA 2: ESTÉTICA (Elegante e Chic) --- */
+        body.theme-beauty {
+            background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+            --primary: #db2777; /* Rosa Pink */
+            --text-main: #831843;
+            --text-sub: #be185d;
+            --btn-bg: #ffffff;
+            --btn-text: #db2777;
+            --btn-border: #fbcfe8;
+        }
+        body.theme-beauty .btn {
+            box-shadow: 0 4px 15px rgba(219, 39, 119, 0.15);
+        }
+        body.theme-beauty .profile-img { border-color: #fbcfe8; }
+
+        /* --- TEMA 3: DARK MODE / TECH (Moderno) --- */
+        body.theme-tech {
+            background-color: #0f172a;
+            --primary: #22c55e; /* Verde Neon */
+            --text-main: #ffffff;
+            --text-sub: #94a3b8;
+            --btn-bg: #1e293b;
+            --btn-text: #ffffff;
+            --btn-border: #22c55e;
+        }
+        body.theme-tech .btn:hover {
+            box-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+            border-color: #4ade80;
+        }
+
+    </style>
+</head>
+
+<body class="theme-tech">
+
+    <div class="container">
+
+<img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80" alt="Tech" class="profile-img">        
+<h1>Rachid - Dev Fullstack</h1>
+        <p>Consultora de Estética e Bem-Estar</p>
+
+        <div class="links">
+            <a href="#" class="btn">📱 Chama no Zap!</a>
+            <a href="#" class="btn">📍 Endereço</a>
+            <a href="#" class="btn">🌐 Entre em nosso Site</a>
+        </div>
+    </div>
+
+</body>
+</html>
